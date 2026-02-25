@@ -1,0 +1,7 @@
+echo "# vishnu-vardhan" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/vishnuvardhan1575/vishnu-vardhan.git
+git push -u origin main
